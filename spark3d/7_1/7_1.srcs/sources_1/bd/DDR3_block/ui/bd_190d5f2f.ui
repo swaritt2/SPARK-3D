@@ -1,0 +1,117 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.823128",
+   "Default View_TopLeft":"220,-89",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port DDR3_0 -pg 1 -lvl 9 -x 3270 -y 540 -defaultsOSRD
+preplace port port-id_clk_100Mhz -pg 1 -lvl 0 -x -10 -y 660 -defaultsOSRD
+preplace port port-id_sys_rst -pg 1 -lvl 0 -x -10 -y 560 -defaultsOSRD
+preplace port port-id_ddr_calib_done -pg 1 -lvl 9 -x 3270 -y 620 -defaultsOSRD
+preplace port port-id_fb_we -pg 1 -lvl 0 -x -10 -y 140 -defaultsOSRD
+preplace port port-id_fb_ready -pg 1 -lvl 9 -x 3270 -y 20 -defaultsOSRD
+preplace port port-id_gpu_clk -pg 1 -lvl 0 -x -10 -y 70 -defaultsOSRD
+preplace port port-id_gpu_rst -pg 1 -lvl 0 -x -10 -y 50 -defaultsOSRD
+preplace port port-id_pix_clk_0 -pg 1 -lvl 0 -x -10 -y -50 -defaultsOSRD
+preplace port port-id_pix_rst_0 -pg 1 -lvl 0 -x -10 -y -30 -defaultsOSRD
+preplace port port-id_video_active_0 -pg 1 -lvl 0 -x -10 -y 0 -defaultsOSRD
+preplace port port-id_underflow_0 -pg 1 -lvl 9 -x 3270 -y 400 -defaultsOSRD
+preplace port port-id_frame_marker_valid -pg 1 -lvl 0 -x -10 -y 110 -defaultsOSRD
+preplace port port-id_frame_marker_ready -pg 1 -lvl 9 -x 3270 -y -100 -defaultsOSRD
+preplace port port-id_swap_ready -pg 1 -lvl 9 -x 3270 -y 730 -defaultsOSRD
+preplace port port-id_swap_done -pg 1 -lvl 9 -x 3270 -y 750 -defaultsOSRD
+preplace port port-id_swap_error -pg 1 -lvl 9 -x 3270 -y 770 -defaultsOSRD
+preplace portBus fb_wdata -pg 1 -lvl 0 -x -10 -y 180 -defaultsOSRD
+preplace portBus fb_addr -pg 1 -lvl 0 -x -10 -y 160 -defaultsOSRD
+preplace portBus draw_x_0 -pg 1 -lvl 0 -x -10 -y -90 -defaultsOSRD
+preplace portBus draw_y_0 -pg 1 -lvl 0 -x -10 -y -70 -defaultsOSRD
+preplace portBus pixel_rgb_0 -pg 1 -lvl 9 -x 3270 -y 380 -defaultsOSRD
+preplace inst mig_7series_0 -pg 1 -lvl 7 -x 2620 -y 580 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 5 -x 1630 -y 650 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 2 -x 420 -y 370 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 1 -x 110 -y 300 -defaultsOSRD
+preplace inst jtag_axi_0 -pg 1 -lvl 4 -x 1200 -y 420 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 1 -x 110 -y 400 -defaultsOSRD
+preplace inst smartconnect_0 -pg 1 -lvl 5 -x 1630 -y 410 -defaultsOSRD
+preplace inst xlconstant_2 -pg 1 -lvl 1 -x 110 -y 200 -defaultsOSRD
+preplace inst spark3d_ddr_write_fi_0 -pg 1 -lvl 3 -x 850 -y 170 -defaultsOSRD
+preplace inst xlconstant_3 -pg 1 -lvl 7 -x 2620 -y 130 -defaultsOSRD
+preplace inst xlconstant_4 -pg 1 -lvl 7 -x 2620 -y 230 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 6 -x 2200 -y 80 -defaultsOSRD
+preplace inst spark3d_axi_reader_w_0 -pg 1 -lvl 5 -x 1630 -y 220 -defaultsOSRD
+preplace inst xlconstant_5 -pg 1 -lvl 4 -x 1200 -y 310 -defaultsOSRD
+preplace inst spark3d_scanout_reset_0 -pg 1 -lvl 8 -x 3030 -y 440 -defaultsOSRD
+preplace inst spark3d_axi_writer_w_0 -pg 1 -lvl 4 -x 1200 -y 130 -defaultsOSRD
+preplace inst spark3d_pixel_to_ddr_0 -pg 1 -lvl 2 -x 420 -y 180 -defaultsOSRD
+preplace inst spark3d_ddr_scanout_0 -pg 1 -lvl 6 -x 2200 -y 360 -defaultsOSRD
+preplace inst spark3d_frame_swap_0 -pg 1 -lvl 8 -x 3030 -y 760 -defaultsOSRD
+preplace netloc clk_in1_0_1 1 0 5 NJ 660 NJ 660 NJ 660 NJ 660 NJ
+preplace netloc clk_wiz_0_clk_out2 1 5 2 N 640 2450
+preplace netloc clk_wiz_0_clk_out3 1 5 2 1950 650 2470
+preplace netloc draw_x_0_1 1 0 6 10J -100 NJ -100 NJ -100 NJ -100 NJ -100 1780J
+preplace netloc draw_y_0_1 1 0 6 20J -90 NJ -90 NJ -90 NJ -90 NJ -90 1890J
+preplace netloc fb_addr_0_1 1 0 2 30J 140 190J
+preplace netloc fb_wdata_0_1 1 0 2 20J 120 200J
+preplace netloc fb_we_0_1 1 0 2 10J 130 NJ
+preplace netloc frame_marker_valid_1 1 0 2 NJ 110 210J
+preplace netloc gpu_rst_0_1 1 0 8 NJ 50 NJ 50 660J -80 N -80 1430 -10 1820 690 N 690 2830
+preplace netloc mig_7series_0_init_calib_complete 1 2 7 700 530 N 530 N 530 1830 560 2370 470 2770J 620 N
+preplace netloc mig_7series_0_mmcm_locked 1 1 7 240 540 NJ 540 NJ 540 NJ 540 1810J 570 2430 480 2750
+preplace netloc mig_7series_0_ui_clk 1 1 7 240 60 680 -10 1020 -10 1400 80 1870J 620 2420 430 2840
+preplace netloc mig_7series_0_ui_clk_sync_rst 1 1 7 230 550 NJ 550 NJ 550 NJ 550 1800J 590 2390 450 2760
+preplace netloc pix_clk_0_1 1 0 8 NJ -50 NJ -50 610J -70 NJ -70 1440J -80 1930J -80 N -80 2800
+preplace netloc pix_rst_0_1 1 0 8 NJ -30 NJ -30 620J -60 NJ -60 1420J 60 1840J 600 2380 440 N
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 2 5 N 410 1000 490 1430 520 1780 630 2460
+preplace netloc proc_sys_reset_0_peripheral_reset 1 2 6 670 20 1000 20 1410 90 1850 580 2400 460 N
+preplace netloc spark3d_axi_reader_w_0_rd_data 1 5 1 1950 50n
+preplace netloc spark3d_axi_reader_w_0_rd_data_last 1 5 1 1960 130n
+preplace netloc spark3d_axi_reader_w_0_rd_data_valid 1 5 1 1900 70n
+preplace netloc spark3d_axi_reader_w_0_rd_error 1 5 1 1940 90n
+preplace netloc spark3d_axi_reader_w_0_rd_ready 1 5 1 1970 110n
+preplace netloc spark3d_axi_writer_w_0_frame_commit 1 4 4 1370J 750 NJ 750 NJ 750 2790
+preplace netloc spark3d_axi_writer_w_0_frame_commit_error 1 4 4 1390J 100 1790J 760 NJ 760 2750
+preplace netloc spark3d_axi_writer_w_0_wr_ready 1 2 3 690 -40 NJ -40 1370
+preplace netloc spark3d_ddr_scanout_0_pixel_rgb 1 6 3 2440J 340 NJ 340 3230
+preplace netloc spark3d_ddr_scanout_0_rd_addr 1 4 3 1450 -70 NJ -70 2390
+preplace netloc spark3d_ddr_scanout_0_rd_data_ready 1 4 3 1440 -60 NJ -60 2400
+preplace netloc spark3d_ddr_scanout_0_rd_len 1 4 3 1460 10 1920J -30 2370
+preplace netloc spark3d_ddr_scanout_0_rd_valid 1 4 3 1480 -40 NJ -40 2380
+preplace netloc spark3d_ddr_scanout_0_swap_safe 1 6 2 NJ 300 2780
+preplace netloc spark3d_ddr_scanout_0_underflow 1 6 3 2430J 330 NJ 330 3240
+preplace netloc spark3d_ddr_write_fi_0_in_ready 1 1 3 230 10 NJ 10 990
+preplace netloc spark3d_ddr_write_fi_0_out_addr 1 3 1 1010 160n
+preplace netloc spark3d_ddr_write_fi_0_out_data 1 3 1 1030 180n
+preplace netloc spark3d_ddr_write_fi_0_out_strb 1 3 1 1000 120n
+preplace netloc spark3d_ddr_write_fi_0_out_valid 1 3 1 990 140n
+preplace netloc spark3d_frame_swap_0_render_base 1 1 8 220 0 NJ 0 NJ 0 NJ 0 1910J -50 NJ -50 NJ -50 3220
+preplace netloc spark3d_frame_swap_0_scanout_base 1 5 4 2000 900 NJ 900 NJ 900 3210
+preplace netloc spark3d_frame_swap_0_scanout_enable 1 5 4 1980 910 NJ 910 NJ 910 3200
+preplace netloc spark3d_frame_swap_0_swap_done 1 8 1 NJ 750
+preplace netloc spark3d_frame_swap_0_swap_error 1 8 1 NJ 770
+preplace netloc spark3d_frame_swap_0_swap_ready 1 8 1 NJ 730
+preplace netloc spark3d_pixel_to_ddr_0_fb_ready 1 2 7 640J -30 NJ -30 NJ -30 1900J -90 N -90 NJ -90 3240
+preplace netloc spark3d_pixel_to_ddr_0_fifo_in_addr 1 2 1 630 170n
+preplace netloc spark3d_pixel_to_ddr_0_fifo_in_data 1 2 1 610 190n
+preplace netloc spark3d_pixel_to_ddr_0_fifo_in_strb 1 2 1 600 210n
+preplace netloc spark3d_pixel_to_ddr_0_fifo_in_valid 1 2 1 640 150n
+preplace netloc spark3d_pixel_to_ddr_0_frame_marker_ready 1 2 7 650J -20 NJ -20 NJ -20 1820J -100 NJ -100 NJ -100 NJ
+preplace netloc spark3d_scanout_reset_0_mig_reset 1 5 4 2010 700 NJ 700 2820J 610 3200
+preplace netloc spark3d_scanout_reset_0_pix_reset 1 5 4 1990 710 NJ 710 2810J 600 3210
+preplace netloc sys_rst_0_1 1 0 7 NJ 560 NJ 560 NJ 560 NJ 560 1430 560 1770J 610 2440
+preplace netloc video_active_0_1 1 0 6 NJ 0 190J -10 630J -50 NJ -50 NJ -50 1880J
+preplace netloc wr_clk_0_1 1 0 8 NJ 70 NJ 70 620J 670 N 670 1360 740 1950 680 N 680 N
+preplace netloc xlconstant_0_dout 1 1 1 200J 300n
+preplace netloc xlconstant_1_dout 1 1 1 200J 390n
+preplace netloc xlconstant_2_dout 1 1 1 N 200
+preplace netloc xlconstant_3_dout 1 7 1 N 130
+preplace netloc jtag_axi_0_M_AXI 1 4 1 1430 370n
+preplace netloc mig_7series_0_DDR3 1 7 2 NJ 540 N
+preplace netloc smartconnect_0_M00_AXI 1 5 2 1860 550 2410
+preplace netloc spark3d_axi_reader_w_0_M_AXI 1 4 2 1470 110 1770
+preplace netloc spark3d_axi_writer_w_0_M_AXI 1 4 1 1380 80n
+levelinfo -pg 1 -10 110 420 850 1200 1630 2200 2620 3030 3270
+pagesize -pg 1 -db -bbox -sgen -190 -120 3460 920
+"
+}
+0

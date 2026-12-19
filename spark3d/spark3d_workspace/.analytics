@@ -1,0 +1,52 @@
+timestamp=[2026-12-07 01:29:31], mode=WORKBENCH_START, duration=0:00:06.197, duration_ms=6197, data={}
+timestamp=[2026-12-07 01:29:32], mode=WORKBENCH_UI_INIT, duration=0:00:00.651, duration_ms=651, data={editors_count=0, platform_editors_count=0, projects_count=0, platform_projects_count=0, active_platform_editor=false, projects=}
+timestamp=[2026-12-07 01:29:34], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:01.450, duration_ms=1450, data={}
+timestamp=[2026-12-07 01:31:35], mode=APP_CREATION, duration=0:00:11.910, duration_ms=11910, data={name=spark3d, project_type=sdk, os=standalone, processor=microblaze, runtime=cpp, platform=mb_hdmi_top, application_type=application}
+timestamp=[2026-12-07 01:40:18], mode=PLATFORM_GENERATION, duration=0:00:04.433, duration_ms=4433, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:40:33], mode=PLATFORM_GENERATION, duration=0:00:09.707, duration_ms=9707, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:40:34], mode=BUILD, duration=0:00:01.003, duration_ms=1003, data={name=spark3d, configuration=Debug, clean_build=false}
+timestamp=[2026-12-07 01:43:16], mode=PLATFORM_GENERATION, duration=0:00:04.597, duration_ms=4597, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:43:16], mode=BUILD, duration=0:00:00.287, duration_ms=287, data={name=spark3d, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 01:43:32], mode=PLATFORM_GENERATION, duration=0:00:08.763, duration_ms=8763, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:43:33], mode=BUILD, duration=0:00:01.317, duration_ms=1317, data={name=spark3d, configuration=Debug, clean_build=false}
+timestamp=[2026-12-07 01:44:36], mode=PLATFORM_GENERATION, duration=0:00:04.538, duration_ms=4538, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:44:36], mode=BUILD, duration=0:00:00.291, duration_ms=291, data={name=spark3d, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 01:44:47], mode=PLATFORM_GENERATION, duration=0:00:08.750, duration_ms=8750, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:44:49], mode=BUILD, duration=0:00:01.776, duration_ms=1776, data={name=spark3d, configuration=Debug, clean_build=false}
+timestamp=[2026-12-07 01:46:05], mode=PLATFORM_GENERATION, duration=0:00:04.396, duration_ms=4396, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:46:06], mode=BUILD, duration=0:00:00.290, duration_ms=290, data={name=spark3d, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 01:46:17], mode=PLATFORM_GENERATION, duration=0:00:08.699, duration_ms=8699, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:46:21], mode=BUILD, duration=0:00:03.660, duration_ms=3660, data={name=spark3d, configuration=Debug, clean_build=false}
+timestamp=[2026-12-07 01:48:39], mode=WORKBENCH_START, duration=0:00:06.048, duration_ms=6048, data={}
+timestamp=[2026-12-07 01:48:40], mode=WORKBENCH_UI_INIT, duration=0:00:00.512, duration_ms=512, data={editors_count=5, platform_editors_count=0, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,mb_hdmi_top,spark3d,spark3d_system}
+timestamp=[2026-12-07 01:48:41], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.840, duration_ms=840, data={}
+timestamp=[2026-12-07 01:57:22], mode=PLATFORM_GENERATION, duration=0:00:04.600, duration_ms=4600, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:57:30], mode=PLATFORM_GENERATION, duration=0:00:03.261, duration_ms=3261, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:57:30], mode=BUILD, duration=0:00:00.292, duration_ms=292, data={name=spark3d, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 01:59:24], mode=PLATFORM_GENERATION, duration=0:00:03.211, duration_ms=3211, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:59:32], mode=PLATFORM_GENERATION, duration=0:00:03.235, duration_ms=3235, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:59:32], mode=BUILD, duration=0:00:00.285, duration_ms=285, data={name=spark3d, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 01:59:47], mode=PLATFORM_GENERATION, duration=0:00:11.074, duration_ms=11074, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 01:59:53], mode=BUILD, duration=0:00:02.912, duration_ms=2912, data={name=spark3d, configuration=Debug, clean_build=false}
+timestamp=[2026-12-07 01:59:54], mode=BUILD, duration=0:00:00.220, duration_ms=220, data={name=spark3d_system, configuration=Debug, clean_build=false}
+timestamp=[2026-12-07 02:36:54], mode=WORKBENCH_START, duration=0:00:05.992, duration_ms=5992, data={}
+timestamp=[2026-12-07 02:36:55], mode=WORKBENCH_UI_INIT, duration=0:00:00.634, duration_ms=634, data={editors_count=5, platform_editors_count=0, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,mb_hdmi_top,spark3d,spark3d_system}
+timestamp=[2026-12-07 02:36:56], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.892, duration_ms=892, data={}
+timestamp=[2026-12-07 02:37:25], mode=PLATFORM_GENERATION, duration=0:00:04.503, duration_ms=4503, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 02:37:41], mode=PLATFORM_GENERATION, duration=0:00:11.128, duration_ms=11128, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 02:37:49], mode=PLATFORM_GENERATION, duration=0:00:04.736, duration_ms=4736, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 02:37:50], mode=BUILD, duration=0:00:00.379, duration_ms=379, data={name=spark3d, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 02:37:50], mode=BUILD, duration=0:00:00.307, duration_ms=307, data={name=spark3d_system, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 02:45:31], mode=PLATFORM_GENERATION, duration=0:00:03.268, duration_ms=3268, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 02:45:31], mode=BUILD, duration=0:00:00.271, duration_ms=271, data={name=spark3d, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 02:45:31], mode=BUILD, duration=0:00:00.297, duration_ms=297, data={name=spark3d_system, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 02:45:45], mode=PLATFORM_GENERATION, duration=0:00:09.060, duration_ms=9060, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 02:45:51], mode=BUILD, duration=0:00:02.932, duration_ms=2932, data={name=spark3d, configuration=Debug, clean_build=false}
+timestamp=[2026-12-07 02:45:52], mode=BUILD, duration=0:00:00.244, duration_ms=244, data={name=spark3d_system, configuration=Debug, clean_build=false}
+timestamp=[2026-12-07 02:46:00], mode=BUILD, duration=0:00:00.295, duration_ms=295, data={name=spark3d, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 02:46:02], mode=BUILD, duration=0:00:02.844, duration_ms=2844, data={name=spark3d, configuration=Debug, clean_build=false}
+timestamp=[2026-12-07 02:46:11], mode=PLATFORM_GENERATION, duration=0:00:04.670, duration_ms=4670, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 02:46:12], mode=BUILD, duration=0:00:00.305, duration_ms=305, data={name=spark3d, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 02:46:21], mode=PLATFORM_GENERATION, duration=0:00:03.341, duration_ms=3341, data={name=mb_hdmi_top}
+timestamp=[2026-12-07 02:46:21], mode=BUILD, duration=0:00:00.301, duration_ms=301, data={name=spark3d, configuration=Debug, clean_build=true}
+timestamp=[2026-12-07 02:46:21], mode=BUILD, duration=0:00:00.306, duration_ms=306, data={name=spark3d_system, configuration=Debug, clean_build=true}
